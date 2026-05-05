@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .input-field {
+    @apply w-full bg-black border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-ngo-purple/50 focus:ring-1 focus:ring-ngo-purple/50 transition-all;
+  }
+  
+  .btn-primary {
+    @apply w-full rounded-xl py-3 font-semibold text-white transition-all shadow-[0_0_15px_rgba(168,85,247,0.3)] hover:shadow-[0_0_25px_rgba(168,85,247,0.5)];
+    background: linear-gradient(90deg, #a855f7, #ec4899);
+  }
+
+  .role-btn {
+    @apply flex-1 py-2 text-sm font-medium rounded-xl border border-white/20 hover:border-white/40 transition-all text-center;
+  }
+
+  .role-btn.donor.active {
+    @apply bg-donor-green border-donor-green text-black shadow-[0_0_15px_rgba(16,185,129,0.3)];
+  }
+  .role-btn.ngo.active {
+    @apply bg-ngo-purple border-ngo-purple text-white shadow-[0_0_15px_rgba(168,85,247,0.3)];
+  }
+  .role-btn.volunteer.active {
+    @apply bg-volunteer-orange border-volunteer-orange text-white shadow-[0_0_15px_rgba(249,115,22,0.3)];
+  }
+}
